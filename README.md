@@ -6,7 +6,7 @@
 <!-- ============ TYPING ANIMATION ============ -->
 <p align="center">
   <a href="https://youtube.com/agitnaeta">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=764BA2&center=true&vCenter=true&width=600&lines=Engineering+Manager+%26+Builder;I+ship+web+products+end-to-end;QR+Attendance+%E2%86%92+HRIS+%E2%86%92+AI+Agents;Clean+architecture%2C+fast+teams%2C+no+chaos" alt="typing" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=764BA2&center=true&vCenter=true&width=600&lines=Builder+%26+Product+Engineer;I+ship+web+products+end-to-end;QR+Attendance+%E2%86%92+HRIS+%E2%86%92+AI+Agents;Clean+architecture%2C+fast+teams%2C+no+chaos" alt="typing" />
   </a>
 </p>
 
@@ -37,35 +37,18 @@
 
 <br>
 
-<!-- ============ STATS ============ -->
-<h3 align="center">📊 GitHub Stats</h3>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=agitnaeta&show_icons=true&count_private=true&hide_border=true&title_color=764ba2&icon_color=667eea&text_color=808080&bg_color=00000000" alt="stats"/>
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=agitnaeta&hide_border=true&stroke=764ba2&ring=764ba2&fire=667eea&currStreakLabel=764ba2&background=00000000" alt="streak"/>
-</p>
-
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=agitnaeta&layout=compact&langs_count=8&hide_border=true&title_color=764ba2&text_color=808080&bg_color=00000000" alt="langs"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=agitnaeta&theme=nord&no-frame=true&no-bg=true&column=7&margin-w=8" alt="trophies"/>
-</p>
-
-<br>
-
 <!-- ============ PROJECTS ============ -->
 <h3 align="center">🚀 Featured Projects</h3>
 
-<p align="center">
-  <a href="https://github.com/agitnaeta/ritmehr">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=agitnaeta&repo=ritmehr&hide_border=true&title_color=764ba2&icon_color=667eea&text_color=808080&bg_color=00000000" alt="ritmehr"/>
-  </a>
-  <a href="https://github.com/agitnaeta/covid19">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=agitnaeta&repo=covid19&hide_border=true&title_color=764ba2&icon_color=667eea&text_color=808080&bg_color=00000000" alt="covid19"/>
-  </a>
-</p>
+<div align="center">
+
+| Project | Description |
+|:--|:--|
+| **[ritmehr](https://github.com/agitnaeta/ritmehr)** | Open-source QR attendance &amp; HRIS — payroll, PPh 21 tax, BPJS, leave, cash advances. Laravel 12 + Backpack. |
+| **[covid19](https://github.com/agitnaeta/covid19)** | Web-based corona detector. |
+| **[NaetalabApi](https://github.com/agitnaeta/NaetalabApi)** | WordPress REST API builder. |
+
+</div>
 
 <br>
 
